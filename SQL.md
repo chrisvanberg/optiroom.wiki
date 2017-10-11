@@ -1,4 +1,4 @@
-###GET_ROOMS
+##GET_ROOMS
 ```
 CREATE VIEW get_rooms     
 AS
@@ -17,7 +17,7 @@ GO
 ```
 
 
-###GET_ROMMSFULL
+##GET_ROMMSFULL
 
 
 
