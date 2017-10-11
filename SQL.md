@@ -1,4 +1,4 @@
-##GET_ROOMS
+#GET_ROOMS
 ```
 CREATE VIEW get_rooms     
 AS
@@ -6,14 +6,12 @@ AS
 		FROM optiroom.opti_room JOIN opti_building 
 		ON opti_room.building_id=opti_building.building_id
 		JOIN opti_type
-		ON opti_room.roomType=opti_type.roomType;
-GO           
+		ON opti_room.roomType=opti_type.roomType           
  
 ``` 
 Pour utiliser cette Procedure : 
 ```
-SELECT * FROM get_rooms;  
-GO   
+SELECT * FROM get_rooms;    
 ```
 
 
@@ -29,10 +27,9 @@ AS
 		ON opti_room.building_id=opti_building.building_id
 		JOIN opti_type
 		ON opti_room.roomType=opti_type.roomType;
-GO            
+         
 ```
 Pour utiliser cette Procedure : 
 ```
-SELECT * FROM get_roomsFull;  
-GO 
+SELECT * FROM get_roomsFull;   
 ```  
