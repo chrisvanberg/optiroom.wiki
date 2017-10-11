@@ -9,7 +9,7 @@ AS
 GO           
  
 ``` 
-## Pour utiliser cette Procedure : 
+Pour utiliser cette Procedure : 
 ```
 SELECT * FROM get_rooms;  
 GO   
@@ -29,8 +29,7 @@ AS
 		ON opti_room.roomType=opti_type.roomType;
 GO            
 ```
-
-## Pour utiliser cette Procedure : 
+Pour utiliser cette Procedure : 
 ```
 SELECT * FROM get_roomsFull;  
 GO 
