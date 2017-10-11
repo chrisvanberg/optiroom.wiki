@@ -17,7 +17,7 @@ GO
 ```
 
 
-##GET_ROMMSFULL
+##GET_ROOMSFULL
 
 
 
