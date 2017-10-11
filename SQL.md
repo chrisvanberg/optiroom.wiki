@@ -1,4 +1,4 @@
-#GET_ROOMS
+GET_ROOMS
 ```
 CREATE VIEW get_rooms     
 AS
@@ -13,11 +13,7 @@ Pour utiliser cette Procedure :
 ```
 SELECT * FROM get_rooms;    
 ```
-
-
-##GET_ROOMSFULL
-
-
+GET_ROOMSFULL
 
 ```
 CREATE VIEW get_roomsFull     
