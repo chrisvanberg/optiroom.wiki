@@ -4,4 +4,4 @@
 1. [Home](https://github.com/KeydownR/optiroom/wiki/)
 1. Install Guide
 1. [Opti_api](https://github.com/KeydownR/optiroom/wiki/Opti_API)
-  1. [Opti_api error guide](https://github.com/KeydownR/optiroom/wiki/opti_API-Error-Code)
+    1. [Opti_api error guide](https://github.com/KeydownR/optiroom/wiki/opti_API-Error-Code)
