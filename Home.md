@@ -4,7 +4,11 @@ ___
 # Optiroom's WIKI
 
 ## Index
-1. [To be definded](https://#)
+1. [Home](https://github.com/KeydownR/optiroom/wiki/)
+1. Install Guide
+1. [Opti_api](https://github.com/KeydownR/optiroom/wiki/Opti_API)
+    1. [Opti_api error guide](https://github.com/KeydownR/optiroom/wiki/opti_API-Error-Code)
+
 
 ## Introduction - *About us !*
 Designed in September of 2017 as a school project during our IT degree in EPHEC, Louvain-La-Neuve, Belgium. **[Optiroom](https://www.optiroom.net)** is a *community and professional marketplace* for people to list and book work-spaces around the world - online or from a smartphone or tablet.
